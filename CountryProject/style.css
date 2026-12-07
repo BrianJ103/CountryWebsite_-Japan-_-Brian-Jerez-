@@ -2,24 +2,99 @@ h1 {
     color: #B5D99C;
     text-align: center;
 }
-nav{
-  padding:15px;
-  text-align: center;
-  font-weight: bold;
-  font-size: 20px;
+
+nav {
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
 }
-nav a{
-  color: #B5D99C;
-  margin:0 10px 0 10px;
-  display:inline-block;
-  width:20%;
-  text-align:center;
-  justify-content: center;
+
+p {
+    color: #B5D99C;
+    margin: 0 10px;
+    display: inline-block;
+    width: 20%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
 }
+footer {
+    color: #B5D99C;
+
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    justify-content: center;
+}
+nav a {
+    color: #B5D99C;
+    margin: 0 10px;
+    display: inline-block;
+    width: 20%;
+    text-align: center;
+}
+
 a {
-  text-decoration: none;
+    text-decoration: none;
 }
-img{
-display: flex; 
-justify-content: center;
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: calc(100% - 40px);
+    margin: 20px;
+    gap: 40px;
+}
+
+.container img:first-child {
+    width: 255px;
+    height: 230px;
+    object-fit: contain;
+}
+
+.container img:last-child {
+    width: 260px;
+    height: 345px;
+    object-fit: contain;
+    margin-top: 0;
+    margin-left: auto;
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    background: #454545;
+}
+
+.main-container {
+    width: 75%;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: linear-gradient(
+        to bottom,
+        #100020 0%,
+        #30105c 50%,
+        #090014 100%
+    );
+}
+
+nav a {
+    color: #B5D99C;
+    margin: 0 10px;
+    display: inline-block;
+    width: 20%;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFFFFF;
+    transform: translateY(-5px) scale(1.08);
+    text-shadow: 0 0 10px #B5D99C;
 }

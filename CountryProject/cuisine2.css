@@ -19,3 +19,31 @@ nav a{
 a {
   text-decoration: none;
 }
+body{
+  background:linear-gradient(135deg, #100020, #30105c, #090014);
+}
+body {
+    margin: 0;
+    background: linear-gradient(
+        to right,
+        #454545 0%,
+        #454545 10%,
+        #20003a 10%,
+        #20003a 90%,
+        #454545 90%,
+        #454545 100%
+    );
+}
+.main-container {
+    width: 75%;
+    margin: 0 auto;
+}
+footer {
+    color: #B5D99C;
+
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    justify-content: center;
+}
