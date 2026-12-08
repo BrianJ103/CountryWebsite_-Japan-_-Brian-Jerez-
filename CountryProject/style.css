@@ -98,3 +98,11 @@ nav a:hover {
     transform: translateY(-5px) scale(1.08);
     text-shadow: 0 0 10px #B5D99C;
 }
+.header img{
+    object-fit: contain;
+    justify-content: center;
+    display: inline-block;
+    background-size: cover;
+    margin-left: auto;
+    margin-right: auto;
+}
