@@ -51,45 +51,33 @@ a {
     margin-right: auto;
 }
 
-.left div{
-    margin: 10px;
+.content {
     display: flex;
-    justify-content: center;
-    margin-right: auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin: 40px;
 }
 
-.left div{
-    margin: 10px;
-    display: flex;
-    justify-content: center;
-    margin-right: auto;
+.left, .right {
+    width: 40%;
 }
-/*
-.left div {
-    width: 255px;
-    height: 230px;
-    object-fit: contain;
-    display: flex;
-    flex: 1;
+
+.center {
+    width: 30%;
+    text-align: center;
 }
-    */
-.center div {
-    width: 255px;
-    height: 230px;
-    object-fit: contain;
-    display: flex;
-    flex: 1;
+
+.center img {
+    width: 250px;
+    height: auto;
 }
-/*
-.right div {
-    width: 255px;
-    height: 230px;
-    object-fit: contain;
-    display: flex;
-    flex: 1;
-    margin-right: auto;
+
+p {
+    color: #B5D99C;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
-*/
 
 html, body {
     margin: 0;
