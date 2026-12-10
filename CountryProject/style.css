@@ -33,8 +33,8 @@ body {
 
 .header img {
     width: 100%;
-    height: auto;
-    display: block;
+    height: 400px;
+    display:inline-block;
 }
 
 .content {
@@ -111,6 +111,10 @@ footer {
 }
 
 h2 {
+    color: #08415c;
+    text-align: center;
+}
+h3 {
     color: #B5D99C;
     text-align: center;
 }

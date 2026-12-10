@@ -86,3 +86,29 @@ nav a:hover {
     transform: translateY(-5px) scale(1.08);
     text-shadow: 0 0 10px #B5D99C;
 }
+
+.language-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    width: 75%;
+    margin: 30px auto;
+}
+
+.left, .right {
+    flex: 1;
+    min-width: 0;
+}
+
+.left p, .right p {
+    color: #B5D99C;
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 20px 0;
+    width: 100%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: left;
+    justify-content: center;
+}
