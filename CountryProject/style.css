@@ -1,82 +1,7 @@
+
 h1 {
     color: #B5D99C;
     text-align: center;
-}
-
-nav {
-    padding: 15px;
-    text-align: center;
-    font-weight: bold;
-    font-size: 20px;
-}
-
-p {
-    color: #B5D99C;
-    margin: 0 10px;
-    display: inline-block;
-    width: 20%;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    text-align: center;
-}
-footer {
-    color: #B5D99C;
-
-    margin-left: auto;
-    margin-right: auto;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    text-align: center;
-    justify-content: center;
-}
-nav a {
-    color: #B5D99C;
-    margin: 0 10px;
-    display: inline-block;
-    width: 20%;
-    text-align: center;
-}
-
-a {
-    text-decoration: none;
-}
-
-.center img{
-    width: 300px;
-    max-width: 90%;
-    border-radius: 10px;
-    margin: 10px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
-    margin: 40px;
-}
-
-.left, .right {
-    width: 40%;
-}
-
-.center {
-    width: 30%;
-    text-align: center;
-}
-
-.center img {
-    width: 250px;
-    height: auto;
-}
-
-p {
-    color: #B5D99C;
-    text-align: center;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 html, body {
@@ -86,10 +11,11 @@ html, body {
 
 body {
     background: #454545;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .main-container {
-    width: 75%;
+    width: 90%;
     min-height: 100vh;
     margin: 0 auto;
     background: linear-gradient(
@@ -100,11 +26,67 @@ body {
     );
 }
 
+.header {
+    width: 100%;
+    text-align: center;
+}
+
+.header img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    margin: 40px;
+}
+
+.left, .right {
+    flex: 1;
+    min-width: 0;
+}
+
+.left p, .right p {
+    color: #B5D99C;
+    font-size: 17px;
+    line-height: 1.6;
+    font-weight: normal;
+    margin: 0;
+    width: 100%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: left;
+}
+
+.center {
+    flex: 0 0 250px;
+    text-align: center;
+}
+
+.center img {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+nav {
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
 nav a {
     color: #B5D99C;
     margin: 0 10px;
     display: inline-block;
-    width: 20%;
     text-align: center;
     text-decoration: none;
     transition: all 0.3s ease;
@@ -115,11 +97,41 @@ nav a:hover {
     transform: translateY(-5px) scale(1.08);
     text-shadow: 0 0 10px #B5D99C;
 }
-.header {
-    object-fit: contain;
-    justify-content: center;
-    display: inline-block;
-    background-size: cover;
-    margin-left: auto;
-    margin-right: auto;
+
+a {
+    text-decoration: none;
+}
+
+footer {
+    color: #B5D99C;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+h2 {
+    color: #B5D99C;
+    text-align: center;
+}
+
+.video-box{
+    background-color: #B5D99C;
+    border: 3px solid #be97c6;
+    border-radius: 15px;
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+}
+.video {
+    background-color: #095256;
+    border: 3px solid #be97c6;
+    border-radius: 10px;
+    padding: 15px;
+}
+.video iframe {
+    width: 80%;
+    height: 350px;
+    border: none;
+    border-radius: 10px;
 }
